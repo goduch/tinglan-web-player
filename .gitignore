@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# User data and downloaded audio
+downloads/
+musicdl_outputs/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Local operating-system/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and generated build/test output
+*.log
+build/
+dist/
+htmlcov/
+.pytest_cache/
+.coverage*
